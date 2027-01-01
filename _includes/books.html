@@ -1,0 +1,1 @@
+{% assign bs = site.data.books | where: "read", include.year %}<ul class="books">{% for b in bs %}<li><img src="{{ b.cover | prepend: '/assets/covers/' | relative_url }}" alt="" width="48"><div><b>{{ b.title }}</b><br>{{ b.author }}{% if b.note %}<br>{{ b.note }}{% endif %}</div></li>{% endfor %}</ul>

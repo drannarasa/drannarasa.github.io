@@ -1,0 +1,16 @@
+# Change these first
+title: vinnie
+description: Data science, PhD research and other thoughts.
+author: Vinnie
+url: "https://drannarasa.github.io"
+baseurl: ""
+
+lang: en-GB
+permalink: /:categories/:title/
+plugins: [jekyll-feed, jekyll-seo-tag, jekyll-sitemap]
+markdown: kramdown
+kramdown: {math_engine: mathjax}
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]
+defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: post}
