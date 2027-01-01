@@ -18,3 +18,8 @@ table{border-collapse:collapse}th,td{text-align:left;padding:6px 16px 6px 0;bord
 .bars{margin:20px 0}.bars div{display:grid;grid-template-columns:96px 1fr 20px;gap:10px;align-items:center;height:30px}.bars span,figcaption{font-size:14px;color:var(--soft)}.bars i{display:block;height:16px;background:var(--link);border-radius:0 4px 4px 0}.bars div:hover i{opacity:.8}
 footer{margin-top:56px;color:var(--soft);font-size:14px}
 @media(max-width:480px){.posts li{display:block}.posts time{display:block;font-size:14px}}
+form label{display:block;font-weight:700;margin:18px 0 4px}
+input,textarea{display:block;width:100%;font:16px/1.5 Verdana,Geneva,sans-serif;padding:9px 11px;border:1px solid var(--soft);border-radius:4px;background:var(--bg);color:var(--text)}
+button{font:700 16px Verdana,Geneva,sans-serif;margin:18px 0 12px;padding:11px 24px;border:0;border-radius:4px;background:var(--link);color:var(--bg);cursor:pointer}button:disabled{opacity:.6}
+input:focus-visible,textarea:focus-visible,button:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.hint{font-size:14px;color:var(--soft);margin:0 0 6px}.trap{display:none}#e-status{font-weight:700}#e-status:empty{display:none}

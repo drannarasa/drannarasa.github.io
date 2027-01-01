@@ -1,0 +1,46 @@
+---
+layout: default
+title: Tutoring
+permalink: /tutoring/
+description: Online tutoring in 11+ Maths and Non-Verbal Reasoning, and Mathematics and Physics from KS2 to A-level.
+---
+<h1>Tutoring</h1>
+<p>I'm an online tutor with over ten years of experience. I have a Master's and a PhD in Mechanical Engineering, so I know maths and physics well beyond A-level.</p>
+<p>I teach:</p>
+<ul>
+<li>11+ Maths and Non-Verbal Reasoning</li>
+<li>Mathematics, from KS2 to A-level</li>
+<li>Physics, from KS2 to A-level</li>
+</ul>
+<h2>Get in touch</h2>
+<p>Tell me a little about what you're looking for and I'll reply by email. If you're under 18, please ask a parent or guardian to fill this in.</p>
+<form id="enquiry" action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="{{ site.form_key }}">
+<input type="hidden" name="subject" value="New tutoring enquiry">
+<input type="hidden" name="from_name" value="Tutoring form">
+<input type="checkbox" name="botcheck" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label for="e-name">Your name</label>
+<input id="e-name" name="name" autocomplete="name" maxlength="100" required>
+<label for="e-email">Email</label>
+<input id="e-email" name="email" type="email" autocomplete="email" maxlength="200" required>
+<label for="e-phone">Phone (optional)</label>
+<input id="e-phone" name="phone" type="tel" autocomplete="tel" maxlength="30">
+<label for="e-message">What would you like help with?</label>
+<p class="hint" id="e-hint">For example, the subject, year group, and any exam dates.</p>
+<textarea id="e-message" name="message" rows="6" maxlength="3000" aria-describedby="e-hint" required></textarea>
+<button>Send</button>
+<p id="e-status" role="status"></p>
+<p class="hint">Your details are sent to me by email through <a href="https://web3forms.com">Web3Forms</a>. I'll only use them to reply to you.</p>
+</form>
+<script>{
+const f=document.getElementById('enquiry'),s=document.getElementById('e-status'),b=f.querySelector('button');
+f.addEventListener('submit',async e=>{
+  e.preventDefault();b.disabled=true;s.textContent='Sending…';
+  try{
+    const r=await fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(f)))});
+    if(!r.ok)throw 0;
+    f.reset();s.textContent="Thank you. Your message has been sent, and I'll reply by email.";
+  }catch{s.textContent="Sorry, that didn't send. Your message is still here, so please try again in a few minutes."}
+  b.disabled=false;
+});
+}</script>
