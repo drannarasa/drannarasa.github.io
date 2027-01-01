@@ -22,4 +22,4 @@ form label{display:block;font-weight:700;margin:18px 0 4px}
 input,textarea{display:block;width:100%;font:16px/1.5 Verdana,Geneva,sans-serif;padding:9px 11px;border:1px solid var(--soft);border-radius:4px;background:var(--bg);color:var(--text)}
 button{font:700 16px Verdana,Geneva,sans-serif;margin:18px 0 12px;padding:11px 24px;border:0;border-radius:4px;background:var(--link);color:var(--bg);cursor:pointer}button:disabled{opacity:.6}
 input:focus-visible,textarea:focus-visible,button:focus-visible{outline:2px solid var(--link);outline-offset:2px}
-.hint{font-size:14px;color:var(--soft);margin:0 0 6px}.trap{display:none}#e-status{font-weight:700}#e-status:empty{display:none}
+.hint{font-size:14px;color:var(--soft);margin:0 0 6px}#e-status{font-weight:700}#e-status:empty{display:none}
